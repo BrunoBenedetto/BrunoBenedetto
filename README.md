@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">📚 Cursando: Análise e Desenvolvimento de Sistemas - IFRR<br>🎯 Objetivos: Ter uma base sólida das ferramentas que vou utilizar e aplicar no ambiente de trabalho<br>💻 Área que pretendo atuar: Fullstack e Automação de Tarefas.</p>
+<p align="left">📚 Cursando: Análise e Desenvolvimento de Sistemas - IFRR<br>🎯 Objetivos: Ter uma base sólida das ferramentas que vou utilizar e aplicar no ambiente de trabalho<br>💻 Área que pretendo atuar: DevOps, Fullstark e Automação de Tarefas.<br>🪪 Atuação: Analista de Cibersegunça Júnior</p>
 
 ###
 
